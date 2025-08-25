@@ -33,6 +33,7 @@ public class  DrawingAppService implements AppService {
 
     @Override
     public void setShapeMode(ShapeMode shapeMode) {
+
         this.shapeMode = shapeMode;
     }
 

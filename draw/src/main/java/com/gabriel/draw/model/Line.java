@@ -10,10 +10,10 @@ import java.awt.*;
 @Data
 public class Line extends Shape {
 
-    public Line(Point start, Point end){
+    public Line(Point start, Point end, Color color){
         super(start);
         this.setEnd(end);
-        this.setColor(Color.RED);
         this.setRendererService(new LineRendererService());
+        this.setColor(Color.RED);
     }
 }
